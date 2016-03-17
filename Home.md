@@ -32,7 +32,7 @@ Though each of the different protocols have slightly different object properties
 * formatOutput - function optional
 ** this lets you take the value returned from the component and let you manipulate it so you have a common output for multiple devices. 
 
-### GPIO Components
+### [GPIO Components]('https://github.com/favor/it/wiki/Gpio-Components')
 
 ### I2C Components
 
