@@ -34,6 +34,6 @@ Though each of the different protocols have slightly different object properties
 
 ### [GPIO Components](https://github.com/favor/it/wiki/Gpio-Components)
 
-### I2C Components
+### [I2C Components](https://github.com/favor/it/wiki/I2C)
 
-### SPI Components
+### [SPI Components](https://github.com/favor/it/wiki/SPI)
