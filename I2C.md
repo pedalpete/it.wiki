@@ -9,7 +9,7 @@ you are interacting with.
 
 The i2c-bus entries is provided at the root level of your config file, not on a per-component basis.
 
-The default location for most linux devices is `/dev/i2csomething` if you are using this location, the i2c-bus entry 
+The default location for most linux devices is `/dev/i2c-0` if you are using this location, the i2c-bus entry 
 can be left blank. 
 
 ## init optional object || array of objects
@@ -38,4 +38,3 @@ that may not always be the case, so at the moment, a type is required. This may 
 ### cmd required hex
 
 the cmd is the command to be written to the register.
-
