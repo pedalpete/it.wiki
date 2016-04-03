@@ -1,4 +1,6 @@
-# Documentation
+# Why Favor
+
+Favor separates business logic from hardware. Software is normally developed for specific hardware, but software developed with Favor can run on multiple different types of hardware. Favor accomplishes this by running a middleware layer that connects to a config file which is stored on your hardware. 
 
 ## Config file
 To use favor to interact with components connected to your device, you will need to create a configuration file which you will store on the device. 
