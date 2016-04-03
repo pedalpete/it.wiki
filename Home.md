@@ -2,6 +2,50 @@
 
 Favor separates business logic from hardware. Software is normally developed for specific hardware, but software developed with Favor can run on multiple different types of hardware. Favor accomplishes this by running a middleware layer that connects to a config file which is stored on your hardware. 
 
+The benefits of running favor is 
+* separating business logic from hardware
+* testable code
+* run the same software on different hardware
+
+To use favor on hardware, you'll need to create a config file with the specifications for your hardware.
+
+## Querying the config file
+You can query the config file for the components connected to your device similar to querying the DOM in javascript. 
+
+`$$('accelerator')` will query your config file for all the accelerators listed in the `type` field 
+
+### by name #
+`$$('#component_name')` will return the component with a `name` field defined
+
+### by count *
+`$$('x*3')` will get the first 3 components
+
+### by attribute [attribute=match]
+`$$([position=left])` will get components where a `position` attribute exists with the value of `left`
+
+### by value .
+`$$('.stream')` will get components where any attribute has the value of `stream`
+
+
+## Simple Interface
+Favor has two simple requests, Set & Get.
+
+After querying the config file as described above, favor takes either a get or set function.
+
+To get a value from a component, call the get method with a callback 
+```
+$$('temperature').get(function(val) {
+       // do something with the val
+});
+```
+
+To set a value call the set method with the value to set and a callback
+```
+$$('led').set(1, function(val) { 
+   // do something after the val is set
+});
+```
+
 ## Config file
 To use favor to interact with components connected to your device, you will need to create a configuration file which you will store on the device. 
 
