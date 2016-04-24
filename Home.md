@@ -83,3 +83,5 @@ Though each of the different protocols have slightly different object properties
 ### [I2C Components](https://github.com/favor/it/wiki/I2C)
 
 ### [SPI Components](https://github.com/favor/it/wiki/SPI)
+
+### [Special Cases](https://github.com/favor/it/wiki/Special-Cases)
