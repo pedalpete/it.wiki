@@ -13,3 +13,4 @@ favor(_query_).set(_value_, function(val) {
 ```
 
 The callback supplied to the `set` method will be called once for each sensor found to match the query.
+[![Hello-world - Turn on LEDS](https://img.youtube.com/vi/bHKyFJ41amA/0.jpg)](https://www.youtube.com/watch?v=bHKyFJ41amA)
