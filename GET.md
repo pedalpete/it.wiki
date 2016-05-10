@@ -10,3 +10,5 @@ favor(_query_).get(function(val) {
 ```
 
 The callback supplied to the `get` method will be called once for each sensor found to match the query. 
+
+[![Getting values from Sensors with Favor](https://img.youtube.com/vi/ujHa-I3ZRUM/0.jpg)](https://www.youtube.com/watch?v=ujHa-I3ZRUM)
