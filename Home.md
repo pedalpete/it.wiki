@@ -28,9 +28,7 @@ You can query the config file for the components connected to your device simila
 
 
 ## Simple Interface
-Favor has two simple requests, Set & Get.
-
-After querying the config file as described above, favor takes either a get or set function.
+Favor has four simple methods, `set`, `get, `watch`, `removeWatch`.
 
 To get a value from a component, call the get method with a callback 
 ```
@@ -45,6 +43,11 @@ $$('led').set(1, function(val) {
    // do something after the val is set
 });
 ```
+
+For more about methods to interact with Favor
+* ### [GET](https://github.com/favor/it/wiki/GET)
+* ### [SET](https://github.com/favor/it/wiki/SET)
+* ### [WATCH & REMOVEWATCH](https://github.com/favor/it/wiki/WATCH)
 
 ## Config file
 To use favor to interact with components connected to your device, you will need to create a configuration file which you will store on the device. 
