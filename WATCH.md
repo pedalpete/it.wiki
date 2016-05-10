@@ -24,3 +24,5 @@ favor(_query_).removeWatch(namedFunction);
 ```
 
 The `removeWatch` does not return any value.
+
+[![Watching Sensors with Favor](https://img.youtube.com/vi/TNrHAl5VF0/0.jpg)](https://www.youtube.com/watch?v=TNrHAl5VF0)
