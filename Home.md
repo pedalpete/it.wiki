@@ -45,9 +45,10 @@ $$('led').set(1, function(val) {
 ```
 
 For more about methods to interact with Favor
-* ### [GET](https://github.com/favor/it/wiki/GET)
-* ### [SET](https://github.com/favor/it/wiki/SET)
-* ### [WATCH & REMOVEWATCH](https://github.com/favor/it/wiki/WATCH)
+* [Get](https://github.com/favor/it/wiki/GET)
+* [Set](https://github.com/favor/it/wiki/SET)
+* [Watch & RemoveWatch](https://github.com/favor/it/wiki/WATCH)
+* [Initialize](https://github.com/favor/it/initialize)
 
 ## Config file
 To use favor to interact with components connected to your device, you will need to create a configuration file which you will store on the device. 
