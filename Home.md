@@ -48,7 +48,7 @@ For more about methods to interact with Favor
 * [Get](https://github.com/favor/it/wiki/GET)
 * [Set](https://github.com/favor/it/wiki/SET)
 * [Watch & RemoveWatch](https://github.com/favor/it/wiki/WATCH)
-* [Initialize](https://github.com/favor/it/initialize)
+* [Initialize](https://github.com/favor/it/wiki/initialize)
 
 ## Config file
 To use favor to interact with components connected to your device, you will need to create a configuration file which you will store on the device. 
